@@ -1,7 +1,7 @@
 /* variaves globais */
 :root{
     /* cores principais */
-    --color-bg: #ffffff;
+    --color-bg: #0c0c0c;
     --color-text: #e6e6e6;
     --color-primary: #0f0;
     --color-header-bg: #111;
@@ -9,10 +9,10 @@
     
     /* bordas e sombras */
     --border-radius: 8px;
-    --shadow-intense:0 0 20px var(var(--color-primary));
-    --shadow-soft: 0 0 15px var(var(--color-primary)), 0 0 15px var(var(--color-primary));
-    --text-glow: 0 0 5px var(var(--color-primary)), 0 0 15px var(var(--color-primary)),
-    0 0 30px var(var(--color-primary));
+    --shadow-intense:0 0 20px var(--color-primary);
+    --shadow-soft: 0 0 15px var(--color-primary), 0 0 15px var(--color-primary);
+    --text-glow: 0 0 5px var(--color-primary), 0 0 15px var(--color-primary),
+    0 0 30px var(--color-primary);
     
     /* espaçamento */
     --padding-header: 15px 40px;
@@ -20,7 +20,7 @@
     
     /* estilos gerais */
     body{ 
-        margin: 0;
+    margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     background-color: var(--color-bg);
     color: var(--color-text);
@@ -41,6 +41,83 @@ header {
 }
 
 
+.logo {
+    display:flex;
+    text-align: center;
+    gap:10px;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color-primary);
+    text-shadow: var(--color-primary);
+    border-radius: var(--border-radius);
+    padding: 5px 10px;
+    box-shadow: var(--shadow-intense);
+  }
+
+.logo img{
+    height: 100px;
+    width: auto;
+    border-radius: var(--border-radius);
+}
+
+
+.nav-links a{
+    margin: 0 20px;
+    color: var(--color-primary);
+     text-decoration: none;
+     font-weight: bold;
+     text-shadow: var(--text-glow);
+     transition: 0.3s;
+}
+
+.nav-links a :hover{
+    color: var(--color-hover-text);
+    text-shadow: 0 0 12px var(--color-primary);
+}
+
+.heder-controls {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.heder-controls input,
+.heder-controls select {
+    padding: 6px 10px;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--border-radius);
+    background-color: transparent;
+    color: var(--color-primary);
+    outline: none;
+    text-shadow: var(--text-glow);
+    transition: 0.3s;
+}
+
+.heder-controls input::placeholder{
+    color: var(--color-primary);
+    opacity: 0.7;
+}
+
+.heder-controls input:focus{
+box-shadow: var(--shadow-soft);}
+
+button{
+    background-color: var(--color-bg);
+    color: var(--color-primary);
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 6px 20px;
+    border: none;
+    border-radius: var(--border-radius);
+    cursor: pointer;
+    box-shadow: var(--shadow-intense);
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-soft);
+}
     
 
 
